@@ -1,0 +1,7 @@
+# Ignore the actual Exvel data files
+*.xlsx
+*.csv
+
+# Ignore the virtual environment
+.venv/
+__pycache__/
